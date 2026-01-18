@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>Library</title>
+</head>
+<body>
+    <h1>My Library</h1>
+
+    <table class="library-items">
+        
+    </table>
+
+    <button id="add-book" type="button">Add Book</button>
+
+    <!-- Modal for the add-book form -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="close" aria-label="Close">&times;</button>
+            <form id="add-form">
+                <div id="form-item">
+                    <label for="title">Book Title</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+
+                <div id="form-item">
+                    <label for="author">Author</label>
+                    <input type="text" id="author" name="author" required>
+                </div>
+
+                <div id="form-item">
+                    <label for="pages">Page Count</label>
+                    <input type="number" min=1 placeholder="1" id="pages" name="pages" required>
+                </div>
+
+                <div id="form-item">
+                    <label for="readStatus">Read Status</label>
+                    <input type="checkbox" id="readStatus" name="readStatus">
+                </div>
+
+                <button type="submit" class="confirm">Add</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
